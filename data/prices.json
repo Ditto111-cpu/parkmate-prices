@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T12:53:28.670267+00:00",
+  "last_updated": "2026-12-27T18:45:00.792338+00:00",
   "update_frequency": "weekly",
   "disclaimer": "Prices are approximate and may have changed. Always verify on official websites.",
   "secure_parking": [
@@ -15,7 +15,7 @@
       "early_bird": 25.0,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:25.685615+00:00",
+      "scraped_at": "2026-12-27T18:44:57.778768+00:00",
       "source": "scraped+fallback+fallback+fallback"
     },
     {
@@ -30,7 +30,7 @@
       "early_bird": 24.0,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:25.688571+00:00",
+      "scraped_at": "2026-12-27T18:44:57.783093+00:00",
       "source": "scraped+fallback+fallback+fallback"
     },
     {
@@ -45,7 +45,7 @@
       "early_bird": 26.0,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:25.691157+00:00",
+      "scraped_at": "2026-12-27T18:44:57.787084+00:00",
       "source": "scraped+fallback+fallback+fallback"
     },
     {
@@ -60,7 +60,7 @@
       "early_bird": 27.0,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:25.693684+00:00",
+      "scraped_at": "2026-12-27T18:44:57.791080+00:00",
       "source": "scraped+fallback+fallback+fallback"
     },
     {
@@ -75,7 +75,7 @@
       "early_bird": 24.0,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:25.696192+00:00",
+      "scraped_at": "2026-12-27T18:44:57.795010+00:00",
       "source": "scraped+fallback+fallback+fallback"
     },
     {
@@ -90,7 +90,7 @@
       "early_bird": 23.0,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:25.699057+00:00",
+      "scraped_at": "2026-12-27T18:44:57.799056+00:00",
       "source": "scraped+fallback+fallback+fallback"
     },
     {
@@ -105,7 +105,7 @@
       "early_bird": 25.0,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:25.701744+00:00",
+      "scraped_at": "2026-12-27T18:44:57.803299+00:00",
       "source": "scraped+fallback+fallback+fallback"
     }
   ],
@@ -122,7 +122,7 @@
       "early_bird": 25.0,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:25.708409+00:00",
+      "scraped_at": "2026-12-27T18:44:57.812851+00:00",
       "source": "error+fallback+fallback+fallback",
       "error": "HTTP 404"
     },
@@ -138,7 +138,7 @@
       "early_bird": 22.0,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:26.195859+00:00",
+      "scraped_at": "2026-12-27T18:44:58.620272+00:00",
       "source": "error+fallback+fallback+fallback",
       "error": "HTTP 404"
     },
@@ -154,7 +154,7 @@
       "early_bird": 20.0,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:26.486810+00:00",
+      "scraped_at": "2026-12-27T18:44:58.982176+00:00",
       "source": "error+fallback+fallback+fallback",
       "error": "HTTP 404"
     },
@@ -170,7 +170,7 @@
       "early_bird": null,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:26.775140+00:00",
+      "scraped_at": "2026-12-27T18:44:59.305267+00:00",
       "source": "error+fallback+fallback",
       "error": "HTTP 404"
     },
@@ -186,7 +186,7 @@
       "early_bird": null,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:27.058861+00:00",
+      "scraped_at": "2026-12-27T18:44:59.666668+00:00",
       "source": "error+fallback+fallback",
       "error": "HTTP 404"
     },
@@ -202,7 +202,7 @@
       "early_bird": 28.0,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:27.328912+00:00",
+      "scraped_at": "2026-12-27T18:45:00.008144+00:00",
       "source": "error+fallback+fallback+fallback",
       "error": "HTTP 404"
     },
@@ -218,7 +218,7 @@
       "early_bird": null,
       "night": null,
       "weekend": null,
-      "scraped_at": "2026-12-27T12:53:27.623218+00:00",
+      "scraped_at": "2026-12-27T18:45:00.356981+00:00",
       "source": "error+fallback+fallback",
       "error": "HTTP 404"
     }
